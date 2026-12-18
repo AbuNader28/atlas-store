@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas - Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="logo">Atlas</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="product.html">Details</a></li>
+        <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>New Products</h2>
+      <div class="grid" id="new-list"></div>
+    </section>
+
+    <section>
+      <h2>Used Items</h2>
+      <p>Cheaper second-hand products in good condition.</p>
+      <div class="grid" id="used-list"></div>
+    </section>
+
+    <section>
+      <button class="button" id="admin-btn" type="button">Admin login</button>
+    </section>
+
+    <section class="admin-only">
+      <h2>Admin: add an item</h2>
+      <form id="admin-form">
+        <input type="text" name="item" placeholder="Item name" required="required" />
+        <input type="number" name="price" placeholder="Price (EGP)" min="1" step="0.01" required="required" />
+        <input type="text" name="icon" placeholder="Emoji, e.g. 🎮" required="required" />
+        <select name="category">
+          <option value="Electronics">Electronics</option>
+          <option value="Clothing">Clothing</option>
+          <option value="Books">Books</option>
+          <option value="Home &amp; Accessories">Home &amp; Accessories</option>
+        </select>
+        <select name="kind">
+          <option value="new-list">New item</option>
+          <option value="used-list">Used item</option>
+        </select>
+        <button class="button" type="submit">Add item</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&#169; 2026 Atlas - Online Shopping in Egypt</p>
+    <p>University project: Network and Web Programming</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

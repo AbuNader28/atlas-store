@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas - Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="logo">Atlas</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="product.html">Details</a></li>
+        <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Your Cart</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-body">
+          <tr>
+            <td colspan="5">Loading cart...</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Total</td>
+            <td id="cart-total">0 EGP</td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section>
+      <h2>Checkout</h2>
+      <form id="checkout-form" action="api.php" method="post" novalidate="novalidate">
+        <label><input type="radio" name="pay" value="Cash on delivery" checked="checked" /> Cash on delivery</label>
+        <label><input type="radio" name="pay" value="Credit card" /> Credit card</label>
+        <label><input type="radio" name="pay" value="Mobile wallet" /> Mobile wallet</label>
+
+        <div id="card-fields" class="card-fields">
+          <label for="card-name">Cardholder name</label>
+          <input type="text" id="card-name" name="card_name" placeholder="Full name on card" />
+
+          <label for="card-number">Card number</label>
+          <input type="text" id="card-number" name="card_number" maxlength="19" placeholder="1234 5678 9012 3456" inputmode="numeric" />
+
+          <div class="card-row">
+            <div>
+              <label for="card-expiry">Expiry date</label>
+              <input type="text" id="card-expiry" name="card_expiry" maxlength="5" placeholder="MM/YY" />
+            </div>
+            <div>
+              <label for="card-cvv">CVV</label>
+              <input type="password" id="card-cvv" name="card_cvv" maxlength="3" placeholder="123" inputmode="numeric" />
+            </div>
+          </div>
+        </div>
+
+        <button class="button" type="submit">Checkout</button>
+        <div id="checkout-msg"></div>
+      </form>
+    </section>
+
+    <section class="note">
+      <h3>Shipping</h3>
+      <p>Delivery is free for orders over 1,000 EGP.</p>
+      <p>Items in your cart are saved in the Atlas database.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&#169; 2026 Atlas - Online Shopping in Egypt</p>
+    <p>University project: Network and Web Programming</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

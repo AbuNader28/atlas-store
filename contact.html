@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas - Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="logo">Atlas</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="product.html">Details</a></li>
+        <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contact Us</h2>
+      <p>Questions about an order or a product? Send us a message.</p>
+    </section>
+
+    <section class="contact">
+      <form id="contact-form" action="api.php" method="post" novalidate="novalidate">
+        <h2>Send us a message</h2>
+        <label for="c-name">Name</label>
+        <input type="text" id="c-name" name="name" required="required" />
+        <label for="c-email">Email</label>
+        <input type="email" id="c-email" name="email" required="required" />
+        <label for="c-subject">Subject</label>
+        <select id="c-subject" name="subject">
+          <option value="Question about an order">Question about an order</option>
+          <option value="Selling used items">Selling used items</option>
+          <option value="Other">Other</option>
+        </select>
+        <label for="c-message">Message</label>
+        <textarea id="c-message" name="message" rows="5" required="required"></textarea>
+        <button class="button" type="submit">Send</button>
+        <div id="contact-msg"></div>
+      </form>
+
+      <aside class="note">
+        <h3>Admin note</h3>
+        <p>Only the admin can add or delete products.</p>
+        <p>The admin logs in with the "Admin login" button on the Products page.</p>
+        <h3>Opening hours</h3>
+        <p>Sunday to Thursday, 9 AM to 6 PM (Cairo time).</p>
+      </aside>
+    </section>
+
+    <section>
+      <h2>About Atlas</h2>
+      <p>Atlas is a student project that shows how an online shop in Egypt can work.</p>
+      <p>We sell new and used products in these categories:</p>
+      <ul>
+        <li>Electronics and accessories</li>
+        <li>Clothing and home items</li>
+        <li>Books</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&#169; 2026 Atlas - Online Shopping in Egypt</p>
+    <p>University project: Network and Web Programming</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
