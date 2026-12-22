@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas - Contact</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <div id="header">
+        <h1 id="logo">Atlas</h1>
+        <ul id="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="add-product.html">Sell</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a id="nav-admin" href="admin.html">Admin</a></li>
+        <li><a id="nav-login" href="login.html">Login</a></li>
+        </ul>
+    </div>
+
+    <div id="main">
+        <h2>Contact Us</h2>
+        <p>Questions about an order or a product? Send us a message.</p>
+        <form id="contact-form" action="#" method="post">
+            <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" />
+            <span class="error" id="name-error"></span>
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" />
+            <span class="error" id="email-error"></span>
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+                <option>Question about an order</option>
+                <option>Selling used items</option>
+                <option>Other</option>
+            </select>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" cols="30"></textarea>
+            <span class="error" id="message-error"></span>
+            <input class="button" type="submit" value="Send" />
+            <p class="message" id="form-message"></p>
+            </div>
+        </form>
+        <div class="note">
+            <h3>Delivery and Returns</h3>
+            <p>Cash on delivery across Egypt. Unused items can be returned within 14 days.</p>
+            <h3>Opening hours</h3>
+            <p>Sunday to Thursday, 9 AM to 6 PM (Cairo time).</p>
+        </div>
+        <h2>About Atlas</h2>
+        <p>Atlas is an online store in Egypt. We sell new and used products:</p>
+        <ul>
+            <li>Electronics and accessories</li>
+            <li>Clothing and home items</li>
+            <li>Books</li>
+        </ul>
+    </div>
+
+    <div id="footer">
+        <p>&#169; 2026 Atlas - Online Shopping in Egypt</p>
+    </div>
+
+    <script type="text/javascript" src="js/validation.js"></script>
+    <script type="text/javascript" src="js/auth.js"></script>
+    <script type="text/javascript" src="js/contact.js"></script>
+</body>
+</html>
